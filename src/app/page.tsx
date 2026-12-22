@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import { ProductCard } from "@/components/ProductCard";
+import { SplineRobot } from "@/components/SplineRobot";
 import { getCategories, getProducts } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
@@ -66,29 +67,9 @@ export default async function HomePage() {
             </div>
           </div>
 
-          {/* Hero visual collage */}
-          <div className="grid grid-cols-2 gap-3 lg:col-span-5">
-            {deals.slice(0, 4).map((p) => (
-              <Link
-                key={p.id}
-                href={`/products/${p.slug}`}
-                className="group rounded-2xl bg-white/10 p-3 backdrop-blur transition hover:bg-white/20"
-              >
-                <div className="aspect-square overflow-hidden rounded-xl bg-white p-2">
-                  <img
-                    src={p.images[0] || "/products/smartphone.svg"}
-                    alt={p.title}
-                    className="h-full w-full object-contain transition group-hover:scale-105"
-                  />
-                </div>
-                <p className="mt-2 truncate text-xs font-semibold text-white">
-                  {p.brand}
-                </p>
-                <p className="text-[11px] font-bold text-amber-300">
-                  ₹{p.price.toLocaleString("en-IN")}
-                </p>
-              </Link>
-            ))}
+          {/* Interactive 3D Cursor-Tracking Spline Robot */}
+          <div className="lg:col-span-5">
+            <SplineRobot />
           </div>
         </div>
       </section>
