@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#fef9c3"/>
+    </linearGradient>
+    <linearGradient id="bag" x1="160" y1="130" x2="440" y2="495">
+      <stop offset="0%" stop-color="#854d0e"/>
+      <stop offset="100%" stop-color="#422006"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#422006" fill-opacity="0.16"/>
+  <path d="M188 128H412L436 456C438 478 420 494 398 494H202C180 494 162 478 164 456L188 128Z" fill="url(#bag)"/>
+  <rect x="188" y="128" width="224" height="32" rx="8" fill="#a16207"/>
+  <rect x="208" y="216" width="184" height="196" rx="18" fill="#fefce8"/>
+  <circle cx="300" cy="284" r="36" fill="#78350f"/>
+  <path d="M294 252C280 270 306 292 292 316" stroke="#fef3c7" stroke-width="5" stroke-linecap="round"/>
+  <rect x="234" y="338" width="132" height="14" rx="7" fill="#451a03"/>
+  <rect x="248" y="366" width="104" height="10" rx="5" fill="#92400e" fill-opacity="0.6"/>
+</svg>

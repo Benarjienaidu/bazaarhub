@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#fce7f3"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="160" y1="110" x2="440" y2="490">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg)"/>
+  <ellipse cx="300" cy="512" rx="145" ry="18" fill="#831843" fill-opacity="0.12"/>
+  <path d="M238 112L122 180L158 292L204 268V490H396V268L442 292L478 180L362 112L300 154L238 112Z" fill="url(#shirt)"/>
+  <path d="M238 112L300 154L276 196L226 144L238 112Z" fill="#dbeafe"/>
+  <path d="M362 112L300 154L324 196L374 144L362 112Z" fill="#dbeafe"/>
+  <rect x="296" y="154" width="8" height="336" fill="#1e3a8a" fill-opacity="0.35"/>
+  <circle cx="300" cy="212" r="4" fill="#fff"/>
+  <circle cx="300" cy="256" r="4" fill="#fff"/>
+  <circle cx="300" cy="300" r="4" fill="#fff"/>
+  <circle cx="300" cy="344" r="4" fill="#fff"/>
+  <circle cx="300" cy="388" r="4" fill="#fff"/>
+  <rect x="322" y="230" width="50" height="56" rx="6" stroke="#dbeafe" stroke-width="4" stroke-opacity="0.7"/>
+</svg>
