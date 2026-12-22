@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_plannersvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_plannersvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#1e3a8a" fill-opacity="0.14"/>
+  
+      <rect x="92" y="148" width="416" height="316" rx="22" fill="#ffffff" stroke="#93c5fd" stroke-width="8"/>
+      <rect x="92" y="148" width="416" height="58" rx="18" fill="#2563eb"/>
+      <rect x="114" y="228" width="66" height="208" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="3"/><rect x="192" y="228" width="66" height="208" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="3"/><rect x="270" y="228" width="66" height="208" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="3"/><rect x="348" y="228" width="66" height="208" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="3"/><rect x="426" y="228" width="66" height="208" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="3"/>
+      <circle cx="176" cy="178" r="10" fill="#ffffff"/>
+      <circle cx="300" cy="178" r="10" fill="#ffffff"/>
+      <circle cx="424" cy="178" r="10" fill="#ffffff"/>
+    
+</svg>

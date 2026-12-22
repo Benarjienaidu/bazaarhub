@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_vacuumsvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ddd6fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_vacuumsvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#4c1d95" fill-opacity="0.14"/>
+  
+      <path d="M98 326L256 266L284 366L106 392C92 394 86 334 98 326Z" fill="#94a3b8"/>
+      <rect x="242" y="232" width="176" height="148" rx="44" fill="#4f46e5"/>
+      <path d="M394 256L486 300C508 310 508 364 484 378L402 424L380 356L394 256Z" fill="#1e293b"/>
+      <rect x="278" y="264" width="66" height="82" rx="14" fill="#e0e7ff" fill-opacity="0.7"/>
+      <rect x="444" y="314" width="22" height="36" rx="10" fill="#fbbf24"/>
+    
+</svg>

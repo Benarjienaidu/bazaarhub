@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_sunscreensvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#fef9c3"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_sunscreensvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#854d0e" fill-opacity="0.14"/>
+  
+      <path d="M206 106H394L370 400H230L206 106Z" fill="#facc15" stroke="#eab308" stroke-width="6"/>
+      <rect x="244" y="400" width="112" height="74" rx="16" fill="#ffffff"/>
+      <rect x="206" y="106" width="188" height="28" rx="8" fill="#ca8a04"/>
+      <circle cx="300" cy="222" r="42" fill="#ffffff"/>
+      <text x="300" y="232" text-anchor="middle" fill="#a16207" font-family="sans-serif" font-size="24" font-weight="800">50+</text>
+      <rect x="248" y="294" width="104" height="14" rx="7" fill="#713f12" fill-opacity="0.7"/>
+      <rect x="262" y="320" width="76" height="10" rx="5" fill="#713f12" fill-opacity="0.4"/>
+    
+</svg>

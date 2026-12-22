@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_containerssvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#cffafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_containerssvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#155e75" fill-opacity="0.14"/>
+  
+      <rect x="118" y="264" width="172" height="148" rx="18" fill="#e0f2fe" stroke="#67e8f9" stroke-width="8"/>
+      <rect x="108" y="236" width="192" height="36" rx="12" fill="#0284c7"/>
+      <rect x="310" y="294" width="172" height="118" rx="18" fill="#e0f2fe" stroke="#67e8f9" stroke-width="8"/>
+      <rect x="300" y="266" width="192" height="36" rx="12" fill="#0ea5e9"/>
+      <rect x="200" y="146" width="200" height="106" rx="18" fill="#f0f9ff" stroke="#38bdf8" stroke-width="8"/>
+      <rect x="190" y="118" width="220" height="34" rx="12" fill="#0369a1"/>
+      <rect x="154" y="318" width="96" height="44" rx="8" fill="#86efac" fill-opacity="0.7"/>
+      <rect x="346" y="334" width="98" height="42" rx="8" fill="#fcd34d" fill-opacity="0.8"/>
+    
+</svg>

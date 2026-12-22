@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_walnutssvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_walnutssvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#7c2d12" fill-opacity="0.14"/>
+  
+      <path d="M180 124H420L440 460C442 480 426 494 406 494H194C174 494 158 480 160 460L180 124Z" fill="#9a3412"/>
+      <rect x="180" y="124" width="240" height="36" rx="10" fill="#ea580c"/>
+      <rect x="210" y="218" width="180" height="186" rx="20" fill="#ffedd5"/>
+      <circle cx="268" cy="296" r="32" fill="#b45309"/>
+      <circle cx="332" cy="296" r="32" fill="#92400e"/>
+      <circle cx="300" cy="346" r="28" fill="#78350f"/>
+    
+</svg>

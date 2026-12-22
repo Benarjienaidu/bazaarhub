@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_brushpenssvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_brushpenssvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#0f172a" fill-opacity="0.14"/>
+  
+      
+        <g transform="translate(132, 120)">
+          <rect x="0" y="34" width="32" height="304" rx="10" fill="#ef4444"/>
+          <polygon points="4,34 28,34 16,0" fill="#ef4444"/>
+          <rect x="2" y="294" width="28" height="44" rx="8" fill="#1e293b"/>
+        </g>
+      
+        <g transform="translate(186, 144)">
+          <rect x="0" y="34" width="32" height="304" rx="10" fill="#f97316"/>
+          <polygon points="4,34 28,34 16,0" fill="#f97316"/>
+          <rect x="2" y="294" width="28" height="44" rx="8" fill="#1e293b"/>
+        </g>
+      
+        <g transform="translate(240, 120)">
+          <rect x="0" y="34" width="32" height="304" rx="10" fill="#facc15"/>
+          <polygon points="4,34 28,34 16,0" fill="#facc15"/>
+          <rect x="2" y="294" width="28" height="44" rx="8" fill="#1e293b"/>
+        </g>
+      
+        <g transform="translate(294, 144)">
+          <rect x="0" y="34" width="32" height="304" rx="10" fill="#22c55e"/>
+          <polygon points="4,34 28,34 16,0" fill="#22c55e"/>
+          <rect x="2" y="294" width="28" height="44" rx="8" fill="#1e293b"/>
+        </g>
+      
+        <g transform="translate(348, 120)">
+          <rect x="0" y="34" width="32" height="304" rx="10" fill="#0ea5e9"/>
+          <polygon points="4,34 28,34 16,0" fill="#0ea5e9"/>
+          <rect x="2" y="294" width="28" height="44" rx="8" fill="#1e293b"/>
+        </g>
+      
+        <g transform="translate(402, 144)">
+          <rect x="0" y="34" width="32" height="304" rx="10" fill="#6366f1"/>
+          <polygon points="4,34 28,34 16,0" fill="#6366f1"/>
+          <rect x="2" y="294" width="28" height="44" rx="8" fill="#1e293b"/>
+        </g>
+      
+        <g transform="translate(456, 120)">
+          <rect x="0" y="34" width="32" height="304" rx="10" fill="#ec4899"/>
+          <polygon points="4,34 28,34 16,0" fill="#ec4899"/>
+          <rect x="2" y="294" width="28" height="44" rx="8" fill="#1e293b"/>
+        </g>
+      
+    
+</svg>

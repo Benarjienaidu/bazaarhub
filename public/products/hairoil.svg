@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_hairoilsvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#bbf7d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_hairoilsvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#14532d" fill-opacity="0.14"/>
+  
+      <rect x="266" y="102" width="68" height="72" rx="18" fill="#15803d"/>
+      <rect x="234" y="170" width="132" height="312" rx="46" fill="#166534"/>
+      <rect x="252" y="266" width="96" height="142" rx="16" fill="#f0fdf4"/>
+      <path d="M300 370C274 336 274 294 300 286C326 294 326 336 300 370Z" fill="#22c55e"/>
+      <path d="M300 286V370" stroke="#14532d" stroke-width="4"/>
+    
+</svg>

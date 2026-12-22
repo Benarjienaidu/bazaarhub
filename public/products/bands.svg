@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_bandssvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_bandssvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#1e3a8a" fill-opacity="0.14"/>
+  
+      <ellipse cx="220" cy="250" rx="92" ry="46" stroke="#22c55e" stroke-width="28" fill="none"/>
+      <ellipse cx="364" cy="276" rx="92" ry="46" stroke="#3b82f6" stroke-width="28" fill="none"/>
+      <ellipse cx="268" cy="348" rx="106" ry="50" stroke="#f59e0b" stroke-width="30" fill="none"/>
+      <ellipse cx="322" cy="404" rx="106" ry="46" stroke="#ef4444" stroke-width="28" fill="none"/>
+    
+</svg>

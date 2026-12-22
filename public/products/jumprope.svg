@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_jumpropesvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_jumpropesvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#713f12" fill-opacity="0.14"/>
+  
+      <rect x="176" y="106" width="44" height="156" rx="18" fill="#0f172a"/>
+      <rect x="380" y="106" width="44" height="156" rx="18" fill="#0f172a"/>
+      <rect x="182" y="136" width="32" height="96" rx="8" fill="#f59e0b"/>
+      <rect x="386" y="136" width="32" height="96" rx="8" fill="#f59e0b"/>
+      <path d="M198 262C198 460 402 460 402 262" stroke="#334155" stroke-width="14" stroke-linecap="round" fill="none"/>
+      <path d="M230 340C244 438 356 438 370 340" stroke="#0d9488" stroke-width="8" stroke-linecap="round" fill="none"/>
+    
+</svg>

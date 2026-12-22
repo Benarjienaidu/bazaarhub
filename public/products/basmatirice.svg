@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_basmatiricesvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_basmatiricesvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#78350f" fill-opacity="0.14"/>
+  
+      <rect x="150" y="138" width="300" height="352" rx="44" fill="#fef9c3" stroke="#ca8a04" stroke-width="10"/>
+      <path d="M210 138V96H390V138" fill="#ca8a04"/>
+      <ellipse cx="300" cy="286" rx="92" ry="62" fill="#15803d"/>
+      <ellipse cx="272" cy="286" rx="12" ry="30" fill="#ffffff"/>
+      <ellipse cx="300" cy="286" rx="12" ry="34" fill="#ffffff"/>
+      <ellipse cx="328" cy="286" rx="12" ry="30" fill="#ffffff"/>
+      <rect x="220" y="388" width="160" height="22" rx="11" fill="#ca8a04"/>
+    
+</svg>

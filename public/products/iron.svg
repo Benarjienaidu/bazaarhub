@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_ironsvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_ironsvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#1e3a8a" fill-opacity="0.14"/>
+  
+      <path d="M108 424H492C498 444 484 456 466 456H122C104 456 98 440 108 424Z" fill="#334155"/>
+      <path d="M112 424C140 318 228 242 368 232L472 292V424H112Z" fill="#2563eb"/>
+      <path d="M170 250C214 176 346 176 420 228L470 292H376L334 252C280 232 232 240 198 282L170 250Z" fill="#1d4ed8"/>
+      <ellipse cx="326" cy="356" rx="34" ry="34" fill="#dbeafe"/>
+      <circle cx="222" cy="382" r="9" fill="#93c5fd"/>
+      <circle cx="254" cy="382" r="9" fill="#93c5fd"/>
+      <circle cx="286" cy="382" r="9" fill="#93c5fd"/>
+    
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_trimmersvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_trimmersvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#0f172a" fill-opacity="0.14"/>
+  
+      <rect x="244" y="96" width="112" height="44" rx="8" fill="#94a3b8"/>
+      <rect x="252" y="82" width="7" height="22" rx="3" fill="#475569"/><rect x="267" y="82" width="7" height="22" rx="3" fill="#475569"/><rect x="282" y="82" width="7" height="22" rx="3" fill="#475569"/><rect x="297" y="82" width="7" height="22" rx="3" fill="#475569"/><rect x="312" y="82" width="7" height="22" rx="3" fill="#475569"/><rect x="327" y="82" width="7" height="22" rx="3" fill="#475569"/><rect x="342" y="82" width="7" height="22" rx="3" fill="#475569"/>
+      <path d="M236 140H364L344 468C342 486 326 496 300 496C274 496 258 486 256 468L236 140Z" fill="#0f172a"/>
+      <circle cx="300" cy="242" r="34" fill="#334155" stroke="#38bdf8" stroke-width="6"/>
+      <rect x="284" y="330" width="32" height="68" rx="16" fill="#475569"/>
+      <circle cx="300" cy="350" r="8" fill="#22c55e"/>
+    
+</svg>

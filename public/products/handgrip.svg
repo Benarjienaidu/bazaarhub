@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_handgripsvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_handgripsvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#064e3b" fill-opacity="0.14"/>
+  
+      <circle cx="300" cy="176" r="46" stroke="#475569" stroke-width="24" fill="none"/>
+      <path d="M266 206L182 444" stroke="#0f172a" stroke-width="58" stroke-linecap="round"/>
+      <path d="M334 206L418 444" stroke="#0f172a" stroke-width="58" stroke-linecap="round"/>
+      <path d="M260 240L198 416" stroke="#10b981" stroke-width="20" stroke-linecap="round"/>
+      <path d="M340 240L402 416" stroke="#10b981" stroke-width="20" stroke-linecap="round"/>
+      <rect x="268" y="266" width="64" height="38" rx="12" fill="#334155"/>
+    
+</svg>

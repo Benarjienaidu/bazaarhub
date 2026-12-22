@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_shakersvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_shakersvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#0f172a" fill-opacity="0.14"/>
+  
+      <path d="M214 142H386L368 486H232L214 142Z" fill="#334155"/>
+      <rect x="200" y="114" width="200" height="44" rx="16" fill="#0f172a"/>
+      <rect x="268" y="88" width="64" height="30" rx="12" fill="#0ea5e9"/>
+      <rect x="234" y="210" width="26" height="236" rx="13" fill="#e2e8f0" fill-opacity="0.3"/>
+      <circle cx="300" cy="306" r="40" stroke="#38bdf8" stroke-width="8" fill="none"/>
+      <path d="M300 282V330M276 306H324" stroke="#38bdf8" stroke-width="8" stroke-linecap="round"/>
+    
+</svg>

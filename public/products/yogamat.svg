@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_yogamatsvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#f0fdfa"/>
+      <stop offset="100%" stop-color="#99f6e4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_yogamatsvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#115e59" fill-opacity="0.14"/>
+  
+      <path d="M122 256C122 184 186 150 220 150H468V420H188C152 420 122 368 122 256Z" fill="#0d9488"/>
+      <ellipse cx="192" cy="285" rx="74" ry="136" fill="#14b8a6"/>
+      <ellipse cx="192" cy="285" rx="48" ry="90" fill="#0f766e"/>
+      <ellipse cx="192" cy="285" rx="22" ry="42" fill="#ccfbf1"/>
+      <rect x="336" y="146" width="24" height="278" rx="10" fill="#1e293b"/>
+    
+</svg>

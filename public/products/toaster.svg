@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_toastersvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#ffedd5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_toastersvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#9a3412" fill-opacity="0.14"/>
+  
+      <path d="M188 156C188 122 222 106 256 106C290 106 312 122 312 156V250H188V156Z" fill="#f59e0b"/>
+      <path d="M300 176C300 142 334 126 368 126C402 126 424 142 424 176V250H300V176Z" fill="#d97706"/>
+      <rect x="120" y="228" width="360" height="236" rx="52" fill="#e2e8f0" stroke="#94a3b8" stroke-width="6"/>
+      <rect x="148" y="256" width="304" height="176" rx="34" fill="#f8fafc"/>
+      <circle cx="222" cy="368" r="24" fill="#1e293b"/>
+      <rect x="336" y="352" width="76" height="24" rx="12" fill="#334155"/>
+      <circle cx="288" cy="368" r="8" fill="#ef4444"/>
+      <rect x="150" y="464" width="44" height="22" rx="8" fill="#1e293b"/>
+      <rect x="406" y="464" width="44" height="22" rx="8" fill="#1e293b"/>
+    
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_earbudssvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#eef2ff"/>
+      <stop offset="100%" stop-color="#c7d2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_earbudssvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#312e81" fill-opacity="0.14"/>
+  
+      <rect x="170" y="210" width="260" height="210" rx="76" fill="#ffffff" stroke="#cbd5e1" stroke-width="6"/>
+      <rect x="170" y="295" width="260" height="6" fill="#cbd5e1"/>
+      <circle cx="300" cy="340" r="8" fill="#10b981"/>
+      <ellipse cx="242" cy="180" rx="34" ry="26" fill="#1e293b"/>
+      <rect x="228" y="196" width="28" height="92" rx="14" fill="#334155"/>
+      <ellipse cx="358" cy="180" rx="34" ry="26" fill="#1e293b"/>
+      <rect x="344" y="196" width="28" height="92" rx="14" fill="#334155"/>
+      <circle cx="242" cy="176" r="10" fill="#38bdf8"/>
+      <circle cx="358" cy="176" r="10" fill="#38bdf8"/>
+    
+</svg>

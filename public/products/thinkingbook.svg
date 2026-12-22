@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_thinkingbooksvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_thinkingbooksvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#0c4a6e" fill-opacity="0.14"/>
+  
+      <rect x="164" y="102" width="272" height="392" rx="22" fill="#0c4a6e"/>
+      <rect x="164" y="102" width="32" height="392" rx="10" fill="#082f49"/>
+      <circle cx="316" cy="250" r="64" fill="#fbbf24" fill-opacity="0.9"/>
+      <rect x="292" y="310" width="48" height="34" rx="8" fill="#94a3b8"/>
+      <rect x="234" y="388" width="164" height="16" rx="8" fill="#bae6fd"/>
+      <rect x="256" y="418" width="120" height="12" rx="6" fill="#7dd3fc" fill-opacity="0.7"/>
+    
+</svg>

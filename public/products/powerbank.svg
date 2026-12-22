@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_powerbanksvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#f0fdf4"/>
+      <stop offset="100%" stop-color="#bbf7d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_powerbanksvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#14532d" fill-opacity="0.14"/>
+  
+      <rect x="172" y="106" width="256" height="390" rx="34" fill="#1e293b"/>
+      <rect x="190" y="124" width="220" height="354" rx="24" fill="#334155"/>
+      <rect x="220" y="156" width="160" height="90" rx="18" fill="#020617"/>
+      <text x="300" y="214" text-anchor="middle" fill="#4ade80" font-family="monospace" font-size="42" font-weight="700">100%</text>
+      <path d="M312 310L268 380H300L288 436L334 364H302L312 310Z" fill="#facc15"/>
+      <rect x="220" y="92" width="44" height="16" rx="4" fill="#475569"/>
+      <rect x="278" y="92" width="44" height="16" rx="4" fill="#475569"/>
+      <rect x="338" y="94" width="38" height="14" rx="6" fill="#0ea5e9"/>
+    
+</svg>

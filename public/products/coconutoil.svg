@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_coconutoilsvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_coconutoilsvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#0369a1" fill-opacity="0.14"/>
+  
+      <rect x="242" y="114" width="116" height="44" rx="14" fill="#0284c7"/>
+      <rect x="188" y="158" width="224" height="320" rx="52" fill="#ffffff" stroke="#7dd3fc" stroke-width="8"/>
+      <circle cx="300" cy="316" r="68" fill="#78350f"/>
+      <circle cx="300" cy="316" r="50" fill="#f8fafc"/>
+      <circle cx="300" cy="316" r="30" fill="#e0f2fe"/>
+      <rect x="244" y="416" width="112" height="16" rx="8" fill="#0284c7"/>
+    
+</svg>

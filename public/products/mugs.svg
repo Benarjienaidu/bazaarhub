@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_mugssvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_mugssvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#78350f" fill-opacity="0.14"/>
+  
+      <path d="M126 232H290V386C290 426 258 458 218 458H198C158 458 126 426 126 386V232Z" fill="#0f766e"/>
+      <path d="M290 264H324C348 264 366 284 366 310C366 336 348 356 324 356H290" stroke="#0f766e" stroke-width="24" fill="none"/>
+      <path d="M312 198H454V336C454 370 426 398 392 398H374C340 398 312 370 312 336V198Z" fill="#ea580c"/>
+      <path d="M454 226H482C502 226 518 244 518 266C518 288 502 306 482 306H454" stroke="#ea580c" stroke-width="20" fill="none"/>
+      <path d="M178 190C166 164 196 146 184 118" stroke="#92400e" stroke-width="8" stroke-linecap="round" stroke-opacity="0.4"/>
+      <path d="M228 190C216 164 246 146 234 118" stroke="#92400e" stroke-width="8" stroke-linecap="round" stroke-opacity="0.4"/>
+    
+</svg>

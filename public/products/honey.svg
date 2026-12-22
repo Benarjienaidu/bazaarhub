@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_honeysvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_honeysvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#713f12" fill-opacity="0.14"/>
+  
+      <rect x="218" y="138" width="164" height="48" rx="14" fill="#78350f"/>
+      <rect x="180" y="186" width="240" height="296" rx="76" fill="#f59e0b"/>
+      <rect x="198" y="206" width="28" height="236" rx="14" fill="#fef08a" fill-opacity="0.45"/>
+      <polygon points="300,264 352,294 352,354 300,384 248,354 248,294" fill="#fef3c7"/>
+      <polygon points="300,290 328,306 328,342 300,358 272,342 272,306" fill="#d97706"/>
+    
+</svg>

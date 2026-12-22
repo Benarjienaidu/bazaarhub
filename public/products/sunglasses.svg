@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <linearGradient id="bg_sunglassessvg" x1="0" y1="0" x2="600" y2="600">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" rx="40" fill="url(#bg_sunglassessvg)"/>
+  <ellipse cx="300" cy="508" rx="145" ry="18" fill="#0c4a6e" fill-opacity="0.14"/>
+  
+      <path d="M100 250C100 356 146 396 208 396C262 396 286 338 286 276C286 238 260 226 206 226C140 226 100 226 100 250Z" fill="#0f172a" stroke="#d97706" stroke-width="14"/>
+      <path d="M500 250C500 356 454 396 392 396C338 396 314 338 314 276C314 238 340 226 394 226C460 226 500 226 500 250Z" fill="#0f172a" stroke="#d97706" stroke-width="14"/>
+      <path d="M276 232H324" stroke="#d97706" stroke-width="12" stroke-linecap="round"/>
+      <path d="M284 268C296 254 304 254 316 268" stroke="#d97706" stroke-width="10" stroke-linecap="round"/>
+      <path d="M132 256L194 358" stroke="#38bdf8" stroke-width="12" stroke-opacity="0.35" stroke-linecap="round"/>
+      <path d="M352 256L414 358" stroke="#38bdf8" stroke-width="12" stroke-opacity="0.35" stroke-linecap="round"/>
+      <path d="M84 246L108 248" stroke="#d97706" stroke-width="12" stroke-linecap="round"/>
+      <path d="M516 246L492 248" stroke="#d97706" stroke-width="12" stroke-linecap="round"/>
+    
+</svg>
