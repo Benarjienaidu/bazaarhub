@@ -21,7 +21,7 @@ export default async function RootLayout({
   const demoMode = !isSupabaseConfigured();
 
   return (
-    <html lang="en" data-scroll-behavior="smooth">
+    <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning>
       <body className="flex min-h-screen flex-col font-sans antialiased">
         <CartProvider>
           <Header categories={categories} demoMode={demoMode} />
