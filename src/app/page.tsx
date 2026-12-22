@@ -10,7 +10,7 @@ import {
 } from "lucide-react";
 import { CategoryIcon } from "@/components/CategoryIcon";
 import { ProductCard } from "@/components/ProductCard";
-import { SplineRobot } from "@/components/SplineRobot";
+import { Robot3D } from "@/components/Robot3D";
 import { getCategories, getProducts } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
@@ -67,9 +67,9 @@ export default async function HomePage() {
             </div>
           </div>
 
-          {/* Interactive 3D Cursor-Tracking Spline Robot */}
+          {/* Watermark-free Three.js 3D Cursor-Tracking Robot */}
           <div className="lg:col-span-5">
-            <SplineRobot />
+            <Robot3D />
           </div>
         </div>
       </section>
