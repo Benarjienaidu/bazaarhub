@@ -7,9 +7,12 @@ import { getCategories } from "@/lib/store";
 import { isSupabaseConfigured } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "BazaarHub — Everything You Need, Delivered Fast",
+  title: {
+    default: "BazaarHub — Everything You Need, Delivered Fast",
+    template: "%s | BazaarHub",
+  },
   description:
-    "Modern multi-category e-commerce marketplace built with Next.js, Supabase, Razorpay & Vercel.",
+    "Shop electronics, fashion, home & kitchen, appliances, beauty, sports, books, and groceries online with fast delivery across India.",
 };
 
 export default async function RootLayout({

@@ -20,7 +20,7 @@ export function Footer() {
           </p>
           <div className="mt-4 inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-800/80 px-3 py-1.5 text-xs text-emerald-400">
             <ShieldCheck className="h-4 w-4" />
-            Secured by Razorpay &amp; Supabase
+            Safe, Encrypted Checkout
           </div>
         </div>
 
