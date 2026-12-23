@@ -98,9 +98,12 @@ export async function getProducts(query: ProductQuery = {}): Promise<Product[]> 
       if (typeof query.maxPrice === "number") q = q.lte("price", query.maxPrice);
       if (typeof query.minRating === "number") q = q.gte("rating", query.minRating);
       if (query.search) {
-        q = q.or(
-          `title.ilike.%${query.search}%,brand.ilike.%${query.search}%,short_description.ilike.%${query.search}%`
-        );
+        const clean = query.search.replace(/[,()*%\\]/g, " ").trim().slice(0, 80);
+        if (clean) {
+          q = q.or(
+            `title.ilike.%${clean}%,brand.ilike.%${clean}%,short_description.ilike.%${clean}%`
+          );
+        }
       }
 
       if (query.sort === "price_asc") q = q.order("price", { ascending: true });

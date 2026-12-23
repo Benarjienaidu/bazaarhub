@@ -5,8 +5,8 @@ import { getDemoCouponsMutable, validateCouponFromList } from "@/lib/store";
 import type { Coupon } from "@/lib/types";
 
 const BodySchema = z.object({
-  code: z.string().min(1),
-  subtotal: z.number().nonnegative(),
+  code: z.string().min(1).max(40),
+  subtotal: z.number().nonnegative().max(10_000_000),
 });
 
 export async function POST(request: Request) {

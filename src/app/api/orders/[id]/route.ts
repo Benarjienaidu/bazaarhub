@@ -10,7 +10,7 @@ const PatchSchema = z.object({
   payment_status: z
     .enum(["pending", "paid", "failed", "refunded"])
     .optional(),
-  tracking_number: z.string().nullable().optional(),
+  tracking_number: z.string().max(100).nullable().optional(),
 });
 
 export async function PATCH(
@@ -38,7 +38,8 @@ export async function PATCH(
       .single();
 
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 400 });
+      console.error("Update order error:", error);
+      return NextResponse.json({ error: "Failed to update order." }, { status: 400 });
     }
     return NextResponse.json({ order: data });
   }

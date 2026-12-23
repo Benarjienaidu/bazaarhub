@@ -73,6 +73,22 @@ export async function POST(request: Request) {
         return NextResponse.json({ error: "Order not found." }, { status: 404 });
       }
 
+      // Guard: ensure the payment signature belongs to THIS exact order
+      if (order.razorpay_order_id && order.razorpay_order_id !== razorpay_order_id) {
+        return NextResponse.json(
+          { error: "Razorpay order ID mismatch." },
+          { status: 400 }
+        );
+      }
+
+      // Guard: never allow simulated verification against a live Razorpay order
+      if (!rzpLive && !String(order.razorpay_order_id || "").startsWith("order_demo_")) {
+        return NextResponse.json(
+          { error: "Demo verification rejected for non-demo order." },
+          { status: 400 }
+        );
+      }
+
       if (order.payment_status !== "paid") {
         await admin
           .from("orders")

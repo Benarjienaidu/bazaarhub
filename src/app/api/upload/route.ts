@@ -1,13 +1,12 @@
 import { NextResponse } from "next/server";
 import { createAdminClient, getAuthenticatedUser } from "@/lib/supabase/server";
 
-const ALLOWED_TYPES = new Set([
-  "image/jpeg",
-  "image/png",
-  "image/webp",
-  "image/gif",
-  "image/svg+xml",
-]);
+const MIME_EXT: Record<string, string> = {
+  "image/jpeg": "jpg",
+  "image/png": "png",
+  "image/webp": "webp",
+  "image/gif": "gif",
+};
 const MAX_BYTES = 5 * 1024 * 1024; // 5 MB
 
 export async function POST(request: Request) {
@@ -36,9 +35,10 @@ export async function POST(request: Request) {
     if (!(file instanceof File)) {
       return NextResponse.json({ error: "No file uploaded." }, { status: 400 });
     }
-    if (!ALLOWED_TYPES.has(file.type)) {
+    const ext = MIME_EXT[file.type];
+    if (!ext) {
       return NextResponse.json(
-        { error: "Only JPG, PNG, WebP, GIF, or SVG images are allowed." },
+        { error: "Only JPG, PNG, WebP, or GIF images are allowed." },
         { status: 400 }
       );
     }
@@ -49,7 +49,6 @@ export async function POST(request: Request) {
       );
     }
 
-    const ext = file.name.split(".").pop()?.toLowerCase() || "png";
     const filePath = `catalog/${Date.now()}-${Math.random()
       .toString(36)
       .slice(2, 8)}.${ext}`;
@@ -63,7 +62,8 @@ export async function POST(request: Request) {
       });
 
     if (uploadErr) {
-      return NextResponse.json({ error: uploadErr.message }, { status: 500 });
+      console.error("Upload storage error:", uploadErr);
+      return NextResponse.json({ error: "Image upload failed." }, { status: 500 });
     }
 
     const {

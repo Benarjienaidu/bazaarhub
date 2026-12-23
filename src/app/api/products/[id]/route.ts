@@ -1,6 +1,32 @@
 import { NextResponse } from "next/server";
+import { z } from "zod";
 import { getDemoProductsMutable } from "@/lib/store";
 import { createAdminClient, getAuthenticatedUser } from "@/lib/supabase/server";
+
+const SafeUrlSchema = z
+  .string()
+  .refine(
+    (u) => u.startsWith("/") || u.startsWith("https://") || u.startsWith("http://"),
+    "Invalid image URL"
+  );
+
+const PatchProductSchema = z.object({
+  title: z.string().min(2).max(200).optional(),
+  brand: z.string().max(120).optional(),
+  category_id: z.string().min(1).optional(),
+  short_description: z.string().max(500).optional(),
+  description: z.string().max(5000).optional(),
+  price: z.number().nonnegative().max(10_000_000).optional(),
+  mrp: z.number().nonnegative().max(10_000_000).optional(),
+  gst_rate: z.number().min(0).max(28).optional(),
+  stock: z.number().int().min(0).max(1_000_000).optional(),
+  images: z.array(SafeUrlSchema).max(12).optional(),
+  highlights: z.array(z.string().max(200)).max(20).optional(),
+  specs: z.record(z.string().max(80), z.string().max(200)).optional(),
+  is_featured: z.boolean().optional(),
+  is_deal: z.boolean().optional(),
+  is_active: z.boolean().optional(),
+});
 
 export async function PATCH(
   request: Request,
@@ -12,28 +38,15 @@ export async function PATCH(
     return NextResponse.json({ error: "Admin access required." }, { status: 403 });
   }
 
-  const body = await request.json();
-  const allowed: Record<string, unknown> = {};
-  for (const key of [
-    "title",
-    "brand",
-    "category_id",
-    "short_description",
-    "description",
-    "price",
-    "mrp",
-    "gst_rate",
-    "stock",
-    "images",
-    "highlights",
-    "specs",
-    "is_featured",
-    "is_deal",
-    "is_active",
-  ]) {
-    if (key in body) allowed[key] = body[key];
+  const parsed = PatchProductSchema.safeParse(await request.json());
+  if (!parsed.success) {
+    return NextResponse.json(
+      { error: "Invalid product update payload." },
+      { status: 400 }
+    );
   }
 
+  const allowed = parsed.data;
   const admin = createAdminClient();
   if (admin) {
     const { data, error } = await admin
@@ -44,7 +57,7 @@ export async function PATCH(
       .single();
 
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 400 });
+      return NextResponse.json({ error: "Unable to update product." }, { status: 400 });
     }
     return NextResponse.json({ product: data });
   }
@@ -54,7 +67,7 @@ export async function PATCH(
   if (idx === -1) {
     return NextResponse.json({ error: "Product not found." }, { status: 404 });
   }
-  list[idx] = { ...list[idx], ...(allowed as Partial<(typeof list)[number]>) };
+  list[idx] = { ...list[idx], ...allowed };
   return NextResponse.json({ product: list[idx] });
 }
 
@@ -72,7 +85,7 @@ export async function DELETE(
   if (admin) {
     const { error } = await admin.from("products").delete().eq("id", id);
     if (error) {
-      return NextResponse.json({ error: error.message }, { status: 400 });
+      return NextResponse.json({ error: "Unable to delete product." }, { status: 400 });
     }
     return NextResponse.json({ deleted: true });
   }

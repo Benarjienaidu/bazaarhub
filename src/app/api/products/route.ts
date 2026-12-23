@@ -9,20 +9,28 @@ import { createAdminClient, getAuthenticatedUser } from "@/lib/supabase/server";
 import type { Product } from "@/lib/types";
 import { slugify } from "@/lib/utils";
 
+const SafeUrlSchema = z
+  .string()
+  .max(500)
+  .refine(
+    (v) => v.startsWith("/") || v.startsWith("https://") || v.startsWith("http://"),
+    "Image URL must be a relative path or http(s) URL."
+  );
+
 const ProductSchema = z.object({
-  category_id: z.string().min(1),
-  brand: z.string().min(1).default(""),
-  title: z.string().min(2),
-  short_description: z.string().default(""),
-  description: z.string().default(""),
-  price: z.number().nonnegative(),
-  mrp: z.number().nonnegative(),
+  category_id: z.string().min(1).max(100),
+  brand: z.string().min(1).max(100).default(""),
+  title: z.string().min(2).max(200),
+  short_description: z.string().max(500).default(""),
+  description: z.string().max(5000).default(""),
+  price: z.number().nonnegative().max(10_000_000),
+  mrp: z.number().nonnegative().max(10_000_000),
   gst_rate: z.number().min(0).max(28).default(18),
-  stock: z.number().int().min(0).default(0),
-  images: z.array(z.string()).default([]),
-  highlights: z.array(z.string()).default([]),
-  specs: z.record(z.string(), z.string()).default({}),
-  tags: z.array(z.string()).default([]),
+  stock: z.number().int().min(0).max(1_000_000).default(0),
+  images: z.array(SafeUrlSchema).max(12).default([]),
+  highlights: z.array(z.string().max(300)).max(20).default([]),
+  specs: z.record(z.string().max(100), z.string().max(300)).default({}),
+  tags: z.array(z.string().max(60)).max(20).default([]),
   is_featured: z.boolean().default(false),
   is_deal: z.boolean().default(false),
   is_active: z.boolean().default(true),
@@ -30,10 +38,16 @@ const ProductSchema = z.object({
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
+  const wantAll = searchParams.get("all") === "1";
+  let includeInactive = false;
+  if (wantAll) {
+    const { isAdmin, configured } = await getAuthenticatedUser();
+    includeInactive = !configured || isAdmin;
+  }
   const products = await getProducts({
     category: searchParams.get("category") ?? undefined,
     search: searchParams.get("q") ?? undefined,
-    includeInactive: searchParams.get("all") === "1",
+    includeInactive,
   });
   return NextResponse.json({ products });
 }
@@ -89,7 +103,8 @@ export async function POST(request: Request) {
         .single();
 
       if (error) {
-        return NextResponse.json({ error: error.message }, { status: 400 });
+        console.error("Create product DB error:", error);
+        return NextResponse.json({ error: "Failed to create product." }, { status: 400 });
       }
       return NextResponse.json({ product: data }, { status: 201 });
     }
